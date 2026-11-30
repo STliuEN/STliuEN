@@ -41,7 +41,7 @@
       <hr />
       <p>
         <code>02</code> &nbsp;<b>Campus Agent</b> <i>(Private)</i> &nbsp;·&nbsp; <i>Multi-Agent Campus Assistant (~10k visits)</i><br />
-        <sub>校内在线运行的 Multi-Agent 助手。在 <b>Go / Temporal</b> 分布式工作流里接入结构化排班查询（PostgreSQL），将工具问答评测集扩充至 0.8 准确率，并持续推进多环境验收与线上 Bad Case 闭环。</sub><br />
+        <sub>校内在线运行的 Multi-Agent 助手。在 <b>Go / Temporal</b> 分布式工作流里接入结构化排班查询（PostgreSQL），扩充结构化工具评测集与端到端校验用例，持续推进多环境验收与线上 Bad Case 闭环。</sub><br />
         <kbd>Go</kbd> <kbd>TypeScript</kbd> <kbd>Temporal</kbd> <kbd>PostgreSQL</kbd>
       </p>
       <hr />
@@ -53,7 +53,7 @@
       <hr />
       <p>
         <code>04</code> &nbsp;<b><a href="https://github.com/STliuEN/DSAFC">DSAFC</a></b> &nbsp;·&nbsp; <i>Deep Graph Clustering on Imperfect Graphs</i><br />
-        <sub>面向真实图数据中“噪声边 & 缺边”的自适应双结构融合深度图聚类（投稿 <i>Applied Intelligence</i>）。科研代码不花哨但很诚实：哪组超参、哪份日志没对上都藏不住。</sub><br />
+        <sub>面向真实图数据中“噪声边 & 缺边”的自适应双结构融合深度图聚类（<i>Applied Intelligence</i> 外审中）。科研代码不花哨但很诚实：哪组超参、哪份日志没对上都藏不住。</sub><br />
         <kbd>PyTorch</kbd> <kbd>Graph Learning</kbd> <kbd>Clustering</kbd>
       </p>
     </td>
